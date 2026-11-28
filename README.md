@@ -9,7 +9,7 @@ Moving beyond traditional isolated open-source homelabs, this environment bridge
 > **Looking for Attack Simulations, Detection Engineering & Progress Logs?**  
 > This repository serves as the **core architecture & code hub** (IaC, KQL, Python). Detailed step-by-step implementation logs, Purple Team MITRE ATT&CK simulations, and incident response write-ups are documented in my dedicated [**Writeups Repository →**]([https://github.com/sudofeliks/Writeups](https://github.com/sudofeliks/Writeups))
 > - [Phase 3: Purple Team & MITRE ATT&CK Simulations](https://github.com/sudofeliks/Writeups) 
-> - [Phase 2: Hybrid infrastructure onboarding]([https://github.com/sudofeliks/Writeups](https://github.com/sudofeliks/Writeups/blob/main/Phase_2_hybrid_infrastructure_onboarding.md)) 
+> - [Phase 2: Hybrid infrastructure onboarding](https://github.com/sudofeliks/Writeups/blob/main/Phase_2_hybrid_infrastructure_onboarding.md) 
 > - [Phase 1: Cloud Onboarding](https://github.com/sudofeliks/Writeups/blob/main/Phase_1_cloud_onboarding.md)
 > - [Phase 0: Hybrid SOC Foundation](https://github.com/sudofeliks/Writeups/blob/main/Phase-0-Hybrid-SOC-Foundation.md)
 
